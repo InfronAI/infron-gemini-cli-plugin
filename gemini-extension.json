@@ -1,0 +1,5 @@
+{
+  "name": "infron",
+  "version": "0.2.0",
+  "description": "Integrate Infron text, media and search APIs, choose models, configure routing and recover asynchronous jobs."
+}
